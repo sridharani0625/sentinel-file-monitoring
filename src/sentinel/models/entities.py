@@ -1,0 +1,2 @@
+"""Domain entities (implementation pending)."""
+
